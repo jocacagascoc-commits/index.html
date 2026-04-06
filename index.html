@@ -1,0 +1,457 @@
+Index.html
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>COFFEE SHOP ORDERING AND TRANSACTION SYSTEM</title>
+</head>
+<body>
+
+    <h1>WELCOME TO OUR COFFEE SHOP</h1>
+    <br>
+    <h3>Choose Your Favorite Coffee</h3>
+    <br>
+
+    <div class="container">
+        
+        
+        <div class="coffee-box">
+            <h5><mark>Black Coffee</mark></h5>
+            <h5><mark><b>P150.00</b></mark></h5>
+            <div class="card">
+                <a href="black.html"> 
+                    <img src="black.png" alt="Black Coffee" width="110" height="80">
+                </a>
+            </div>
+          <mark class="desc"> PERFECTLYBITTER, PERFECTLY <br>FLAVOURED.</mark>
+        </div>
+
+        
+        <div class="coffee-box">
+            <h5><mark>Flat White Coffee</mark></h5>
+            <h5><mark><b>P150.00</b></mark></h5>
+            <div class="card">
+                <a href="flat white.html"> 
+                    <img src="flat.png" alt="Flat White Coffee" width="110" height="80">
+                </a>
+            </div>
+          <mark class="desc">   HARMONIOUS<br> BLEND OF SWEETNESS<br> AND RICH FLAVOR.ㅤ</mark>
+        </div>
+
+        
+        <div class="coffee-box">
+            <h5><mark>Macha Latte</mark></h5>
+            <h5><mark><b>P150.00</b></mark></h5>
+            <div class="card">
+                <a href="macha latte.html"> 
+                    
+                    <img src="Matcha.png" alt="Macha Latte" width="110" height="80">
+                </a>
+            </div>
+          <mark class="desc">  TASTY,DELICIOUS<br> PERFECT FOR ALL YOUR <br>FRIENDS AND DAMILY</mark>
+        </div>
+
+    </div>
+
+</body>
+</html>
+
+
+
+
+Black.html
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <center><img src="black.png" width="150"></center>
+    <center>
+        <br>
+        Enjoy the coffee with your family and friends:)
+        <div>
+          <h3>Are you sure you want to order it?</h3>
+          
+          <div>
+            <a href="receipt.html">YES</a>
+            
+            <a href="index.html">NO (back)</a>
+          </div>
+        </div>
+    </center>
+</body>
+</html>
+
+
+Flat white.html
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <center><img src="flat.png" width="150"></center>
+    <center>
+        <br>
+        Enjoy the coffee with your family and friends:)
+        <div>
+          <h3>Are you sure you want to order it?</h3>
+          
+          <div>
+            <a href="receipt.html">YES</a>
+            
+            <a href="index.html">NO (back)</a>
+          </div>
+        </div>
+    </center>
+</body>
+</html>
+
+
+macha.html
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <center><img src="Matcha.png" width="150"></center>
+    <center>
+        <br>
+        Enjoy the coffee with your family and friends:)
+        <div>
+          <h3>Are you sure you want to order it?</h3>
+          
+          <div>
+            <a href="receipt.html">YES</a>
+            
+            <a href="index.html">NO (back)</a>
+          </div>
+        </div>
+    </center>
+</body>
+</html>
+
+
+Receipt.html
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Coffee Shop Order</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div>
+        <input>
+
+        <div id="orderForm">
+            <h2>Order Here</h2>
+            
+            <div class="input-group">
+                <label><b>Name:</b></label>
+                <input placeholder="Enter full name">
+            </div>
+
+            <div class="input-group">
+                <label><b>Money (₱):</b></label>
+                <input type="number" placeholder="0.00">
+            </div>
+
+            <div class="input-group">
+                <label><b>Quantity:</b></label>
+                <input type="number" value="1" min="1">
+            </div>
+
+            <p>Price: <b>₱150.00 each</b></p>
+
+            
+            <label for="toggleReceipt" class="generate-btn">
+                GENERATE RECEIPT
+            </label>
+
+            <a href="index.html" class="back-btn">BACK</a>
+        </div>
+        
+        <div id="receiptArea">
+            <h3>OFFICIAL RECEIPT</h3>
+            <hr>
+            <div class="receipt-content">
+                <p><b>Status:</b> Order Confirmed</p>
+                <p><b>Payment:</b> Cash on Delivery</p>
+                <p><b>Location:</b> Artisan Cafe Main</p>
+                <hr>
+                <p style="text-align: center;">Thank you for your purchase!</p>
+            </div>
+            <a href="receipt.html" class="new-order-btn">NEW ORDER</a>
+        </div>
+    </div>
+
+</body>
+</html>
+
+
+
+
+Style.css
+
+:root {
+    --joachim: #3d2b1f;
+    --cagas: #c8ad7f;
+    --kolor: #fdf5e6;
+    --kape: #ffffff;    
+    --transition: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
+}
+
+@keyframes fadeInScale {
+    from { opacity: 0; transform: scale(0.95) translateY(10px); }
+    to { opacity: 1; transform: scale(1) translateY(0); }
+}
+
+body {
+    background-color: #f4ece2;
+    font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    color: var(--joachim);
+    margin: 0;
+    padding: 40px 20px;
+    line-height: 1.6;
+}
+
+h1, h3 {
+    text-align: center;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+h1 { font-weight: 900; color: var(--joachim); margin-bottom: 5px; }
+h3 { font-weight: 300; color: #8d6e63; margin-top: 0; }
+
+
+
+
+
+
+
+/* ---------------- MENU GRID ---------------- */
+.container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px;
+    max-width: 1000px;
+    margin: 40px auto;
+}
+
+.coffee-box {
+    background: var(--kape);
+    padding: 30px;
+    border-radius: 20px;
+    text-align: center;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.05);
+    transition: var(--transition);
+    animation: fadeInScale 0.6s ease forwards;
+}
+
+.coffee-box:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 30px rgba(61, 43, 31, 0.15);
+}
+
+mark {
+    background: none;
+    color: var(--joachim);
+    font-size: 1.2rem;
+    font-weight: bold;
+    display: block;
+}
+
+.coffee-box h5:last-of-type mark {
+    color: var(--cagas);
+    font-size: 1rem;
+    margin-bottom: 15px;
+}
+
+.card img {
+    border-radius: 12px;
+    transition: var(--transition);
+    filter: drop-shadow(0 5px 15px rgba(0,0,0,0.1));
+}
+
+.card a:hover img {
+    transform: scale(1.1) rotate(2deg);
+}
+
+
+
+
+
+
+
+/* ---------------- BUTTONS ---------------- */
+a, button {
+    cursor: pointer;
+    transition: var(--transition);
+    text-decoration: none;
+    display: inline-block;
+}
+
+
+
+/* YES / GENERATE Button */
+body center > div > div a:first-child, 
+button {
+    background: var(--joachim);
+    color: var(--kape);
+    padding: 12px 30px;
+    border-radius: 50px;
+    border: none;
+    font-weight: bold;
+    box-shadow: 0 4px 10px rgba(61, 43, 31, 0.3);
+}
+
+body center > div > div a:first-child:hover,
+button:hover {
+    background: #5d4037;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 15px rgba(61, 43, 31, 0.4);
+}
+
+
+
+
+
+/* NO / BACK Button */
+body center > div > div a:last-child,
+.back-btn {
+    color: var(--joachim);
+    padding: 11px 30px;
+    border-radius: 50px;
+    border: 2px solid var(--cagas);
+    font-weight: bold;
+}
+
+body center > div > div a:last-child:hover,
+.back-btn:hover {
+    background: var(--cagas);
+    color: white;
+}
+
+
+
+
+
+
+
+/* ---------------- ORDER FORM ---------------- */
+#orderForm {
+    max-width: 400px;
+    margin: 50px auto;
+    background: var(--kape);
+    padding: 40px;
+    border-radius: 25px;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+}
+
+.input-group input {
+    width: 100%;
+    padding: 12px;
+    margin-top: 5px;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    box-sizing: border-box;
+    background: #fafafa;
+    transition: var(--transition);
+}
+
+.input-group input:focus {
+    outline: none;
+    border-color: var(--cagas);
+    background: var(--kape);
+    box-shadow: 0 0 0 4px rgba(200, 173, 127, 0.2);
+}
+
+
+
+
+
+
+
+/* ---------------- RECEIPT ---------------- */
+
+#receiptArea {
+    display: block; 
+    max-height: 0;
+    opacity: 0;
+    overflow: hidden;
+    transform: translateY(30px);
+    transition: var(--transition);
+    margin: 0 auto;
+    background: white;
+    padding: 0 30px;
+}
+
+
+.hidden-trigger:checked ~ #receiptArea {
+    max-height: 600px;
+    opacity: 1;
+    padding: 30px;
+    transform: translateY(0);
+    margin-top: 30px;
+    border: 2px dashed var(--joachim);
+}
+
+.hidden-trigger:checked ~ #orderForm {
+    opacity: 0.4;
+    filter: blur(2px);
+    pointer-events: none;
+    transform: scale(0.95);
+}
+
+
+.generate-btn {
+    display: block;
+    background: var(--joachim);
+    color: var(--kape);
+    padding: 14px;
+    border-radius: 50px;
+    font-weight: bold;
+    text-align: center;
+    cursor: pointer;
+    margin-bottom: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+}
+
+.generate-btn:active {
+    transform: scale(0.95);
+}
+
+.new-order-btn {
+    display: block;
+    text-align: center;
+    background: #f0f0f0;
+    padding: 10px;
+    border-radius: 8px;
+    color: #333;
+    font-size: 0.8rem;
+    text-decoration: none;
+    margin-top: 15px;
+}
